@@ -1,0 +1,16 @@
+.venv/
+__pycache__/
+.ipynb_checkpoints/
+*.pyc
+*.tmp
+*.part
+*.wav
+*.zip
+data/audio/
+.env
+.vscode/
+.cache/
+.streamlit/secrets.toml
+run.log
+*.safetensors
+*.pt

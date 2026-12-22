@@ -1,0 +1,12 @@
+,value
+Accuracy,0.98
+Precision,0.0
+Recall,0.0
+F1,0.0
+F2,0.0
+AP,0.02
+AUC,0.5
+TP,0.0
+FP,0.0
+TN,784.0
+FN,16.0
